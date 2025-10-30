@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1081251084737",
+    "project_id": "student-grades-cd",
+    "storage_bucket": "student-grades-cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1081251084737:android:3d778a318cc6ba81045740",
+        "android_client_info": {
+          "package_name": "com.estudiante.studentgradesapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbDKfS7qHwkmbzAhgYNuAm6TTZprQ2j6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
